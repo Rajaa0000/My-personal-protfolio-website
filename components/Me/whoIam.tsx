@@ -78,6 +78,26 @@ function WhoIam() {
             </motion.div>
           ))}
       </div>
+      <motion.div 
+        className="flex items-center justify-center z-10"
+        initial={{ opacity: 0, scale: 0.4, rotate: -90 }}
+        animate={{ opacity: 1, scale: 1, rotate: 0 }}
+        transition={{ duration: 1, ease: "backOut" }}
+      >
+        <div className="rounded-full p-[0.4rem] bg-gradient-to-br from-[#C17B5C] to-[#D4A574]">
+          <div className="p-[0.4rem] bg-[#F5E6D3] rounded-full">
+            <div className="relative rounded-full w-52 h-52 sm:w-64 sm:h-64 lg:w-80 lg:h-80 overflow-hidden border-4 border-[#F5E6D3]">
+              <Image
+                src="/rajaa.jpg"
+                alt="Profile"
+                fill
+                className="rounded-full object-cover"
+                priority
+              />
+            </div>
+          </div>
+        </div>
+      </motion.div>
 
       
 
